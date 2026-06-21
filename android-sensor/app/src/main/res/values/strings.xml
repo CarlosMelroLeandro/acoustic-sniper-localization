@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensor Node</string>
+
+    <!-- Labels -->
+    <string name="label_status">Status</string>
+    <string name="label_position">Sensor position (ENU frame, metres)</string>
+    <string name="hint_url">Fusion Node URL (http://host:port)</string>
+    <string name="hint_sensor_id">Sensor ID (e.g. phone_01)</string>
+
+    <!-- Status -->
+    <string name="status_stopped">Stopped</string>
+    <string name="status_running">Running — listening for events…</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+</resources>

@@ -1,0 +1,54 @@
+# ── Private / local-only directories ─────────────────────────────────────────
+paper/
+source/
+.claude/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── LaTeX build artefacts (if ever present at root) ──────────────────────────
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# ── Copyrighted reference PDFs ────────────────────────────────────────────────
+References/*.pdf
+
+# ── Generated datasets (large binary files) ──────────────────────────────────
+detection_model/data/X.npy
+detection_model/data/y.npy
+detection_model/data/meta.npz
+
+# ── Android / Gradle build artefacts ─────────────────────────────────────────
+android-sensor/.gradle/
+android-sensor/app/build/
+android-sensor/build/
+android-sensor/local.properties
+*.apk
+*.aab
+
+# ── OS / editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

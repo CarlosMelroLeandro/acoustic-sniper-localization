@@ -1,0 +1,32 @@
+{
+  "n_scenarios_requested": 2000,
+  "n_scenarios_ok": 2000,
+  "n_scenarios_failed": 0,
+  "n_sensors": 8,
+  "fs": 48000,
+  "win_ms": 20.0,
+  "hop_ms": 10.0,
+  "win_samples": 960,
+  "hop_samples": 480,
+  "label_radius_ms": 10.0,
+  "snr_min": 0.0,
+  "snr_max": 30.0,
+  "p_miss": 0.1,
+  "bg_keep_ratio": 0.1,
+  "dist_range": [
+    100.0,
+    1000.0
+  ],
+  "seed": 42,
+  "total_windows": 297546,
+  "class_counts": {
+    "MB": 28928,
+    "SW": 26571,
+    "BG": 242047
+  },
+  "class_fractions": {
+    "MB": 0.0972,
+    "SW": 0.0893,
+    "BG": 0.8135
+  }
+}

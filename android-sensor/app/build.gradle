@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.sensornode'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.sensornode"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // Keep TFLite model from being compressed — required for MappedByteBuffer loading
+    aaptOptions {
+        noCompress "tflite"
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.10.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // TFLite
+    implementation 'org.tensorflow:tensorflow-lite:2.13.0'
+
+    // HTTP client
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+
+    // JSON
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // GPS (FusedLocationProvider)
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+}
